@@ -7,6 +7,6 @@ export async function getRetriever() {
     const vectorStore = await getVectorStore();
 
     return vectorStore.asRetriever({
-        k: 6,
+        k: 4,
     });
 }

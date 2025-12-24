@@ -6,7 +6,7 @@ export const llm = new ChatOpenAI({
     apiKey: process.env.OPENROUTER_API_KEY,
 
     // 🔥 Recommended model for RAG
-    model: "anthropic/claude-opus-4.5",
+    model: "openai/gpt-5.2",
 
     streaming: true,
 

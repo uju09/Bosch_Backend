@@ -26,5 +26,10 @@ export async function ingest() {
     console.log("✅ Ingestion completed successfully");
 }
 
+// ingest().catch((error) => {
+//     console.error("❌ Error during ingestion:", error);
+//     process.exit(1);
+// });
+
 
 
